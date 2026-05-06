@@ -1,0 +1,27 @@
+﻿  AboutForm.cpp
+C:\Users\user\OneDrive\Desktop\ticketBuy\ticketBuy\MainOyna.h(175,2): error C2065: 'AboutForm': undeclared identifier
+  (compiling source file 'AboutForm.cpp')
+  
+C:\Users\user\OneDrive\Desktop\ticketBuy\ticketBuy\MainOyna.h(175,13): error C2065: 'aboutForm': undeclared identifier
+  (compiling source file 'AboutForm.cpp')
+  
+C:\Users\user\OneDrive\Desktop\ticketBuy\ticketBuy\MainOyna.h(175,31): error C2061: syntax error: identifier 'AboutForm'
+  (compiling source file 'AboutForm.cpp')
+  
+C:\Users\user\OneDrive\Desktop\ticketBuy\ticketBuy\MainOyna.h(176,2): error C2065: 'aboutForm': undeclared identifier
+  (compiling source file 'AboutForm.cpp')
+  
+  MainOyna.cpp
+C:\Users\user\OneDrive\Desktop\ticketBuy\ticketBuy\AboutForm.h(158,3): error C2065: 'MainOyna': undeclared identifier
+  (compiling source file 'MainOyna.cpp')
+  
+C:\Users\user\OneDrive\Desktop\ticketBuy\ticketBuy\AboutForm.h(158,13): error C2065: 'mainOyna': undeclared identifier
+  (compiling source file 'MainOyna.cpp')
+  
+C:\Users\user\OneDrive\Desktop\ticketBuy\ticketBuy\AboutForm.h(158,30): error C2061: syntax error: identifier 'MainOyna'
+  (compiling source file 'MainOyna.cpp')
+  
+C:\Users\user\OneDrive\Desktop\ticketBuy\ticketBuy\AboutForm.h(161,3): error C2065: 'mainOyna': undeclared identifier
+  (compiling source file 'MainOyna.cpp')
+  
+  Generating Code...

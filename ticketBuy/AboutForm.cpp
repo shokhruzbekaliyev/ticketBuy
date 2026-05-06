@@ -1,0 +1,5 @@
+#include "AboutForm.h"
+#include "MainOyna.h"
+#include "SevimliForm.h"
+#include "ArxivForm.h"
+#include "ProfilForm.h"
